@@ -1,0 +1,182 @@
+{
+  "user": {
+    "name": "Emily King",
+    "role": "Realtor",
+    "avatar": "https://i.pravatar.cc/150?img=5"
+  },
+  "contacts": {
+    "new": [
+      {
+        "id": "c1",
+        "name": "Gregory Clark",
+        "role": "Manager",
+        "avatar": "https://i.pravatar.cc/150?img=11",
+        "phone": "(555) 123-4567",
+        "email": "clark@gmail.com",
+        "location": "New York, USA",
+        "specialty": "Manager",
+        "analytics": {
+          "averageScore": { "value": 430, "change": "+38 pts", "period": "Last weeks", "rawValues": [380, 410, 430, 430] },
+          "topCharts": [
+            { "id": "t1", "value": 138, "color": "yellow" },
+            { "id": "t2", "value": 20, "pattern": "dots" },
+            { "id": "t3", "value": 123, "pattern": "stripes" },
+            { "id": "t4", "value": 123, "color": "gray" }
+          ],
+          "metrics": [
+            { "id": "m1", "label": "Deal Started", "value": 19, "color": "yellow", "indicator": "1^", "progress": 65 },
+            { "id": "m2", "label": "Lost Deals", "value": 25, "color": "red", "progress": 80 },
+            { "id": "m3", "label": "Won Deals", "value": 24, "color": "green", "indicator": "22^", "progress": 75 }
+          ]
+        },
+        "tasks": [
+          { "id": "t1", "text": "Enroll in real estate courses", "time": "6:11 PM", "completed": true },
+          { "id": "t2", "text": "Conduct price analysis", "time": "8:32 AM", "completed": true },
+          { "id": "t3", "text": "Enhance feedback system", "time": "8:12 PM", "completed": false }
+        ],
+        "chat": {
+          "messages": [
+            { "id": "msg1", "text": "Deal, I need to check something!", "time": "8:32 AM", "sender": "other", "avatar": "https://i.pravatar.cc/150?img=11" }
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "name": "George Allen",
+        "role": "Broker",
+        "avatar": "https://i.pravatar.cc/150?img=12",
+        "phone": "(555) 234-5678",
+        "email": "george.a@techneth.com",
+        "location": "Chicago, USA",
+        "specialty": "Commercial Real Estate",
+        "analytics": {
+          "averageScore": { "value": 315, "change": "+12 pts", "period": "Last weeks", "rawValues": [280, 290, 310, 315] },
+          "topCharts": [
+            { "id": "t1", "value": 90, "color": "yellow" },
+            { "id": "t2", "value": 45, "pattern": "dots" },
+            { "id": "t3", "value": 70, "pattern": "stripes" },
+            { "id": "t4", "value": 110, "color": "gray" }
+          ],
+          "metrics": [
+            { "id": "m1", "label": "Listings", "value": 12, "color": "yellow", "indicator": "3^", "progress": 40 },
+            { "id": "m2", "label": "Lost Deals", "value": 8, "color": "red", "progress": 20 },
+            { "id": "m3", "label": "Won Deals", "value": 15, "color": "green", "indicator": "10^", "progress": 55 }
+          ]
+        },
+        "tasks": [
+          { "id": "t1", "text": "Finalize commercial lease agreement", "time": "10:30 AM", "completed": false },
+          { "id": "t2", "text": "Call warehouse owner", "time": "1:00 PM", "completed": true }
+        ],
+        "chat": {
+          "messages": [
+            { "id": "msg1", "text": "The lease is ready for review.", "time": "9:15 AM", "sender": "other", "avatar": "https://i.pravatar.cc/150?img=12" }
+          ]
+        }
+      },
+      {
+        "id": "c3",
+        "name": "Megan Brooks",
+        "role": "Analyst",
+        "avatar": "https://i.pravatar.cc/150?img=20",
+        "phone": "(555) 345-6789",
+        "email": "megan.b@analyst.com",
+        "location": "Boston, USA",
+        "specialty": "Market Research",
+        "analytics": {
+          "averageScore": { "value": 520, "change": "+45 pts", "period": "Last weeks", "rawValues": [420, 480, 500, 520] },
+          "topCharts": [
+            { "id": "t1", "value": 200, "color": "yellow" },
+            { "id": "t2", "value": 80, "pattern": "dots" },
+            { "id": "t3", "value": 150, "pattern": "stripes" },
+            { "id": "t4", "value": 95, "color": "gray" }
+          ],
+          "metrics": [
+            { "id": "m1", "label": "Reports", "value": 24, "color": "yellow", "indicator": "5^", "progress": 85 },
+            { "id": "m2", "label": "Lost Deals", "value": 2, "color": "red", "progress": 5 },
+            { "id": "m3", "label": "Won Deals", "value": 22, "color": "green", "indicator": "18^", "progress": 90 }
+          ]
+        },
+        "tasks": [
+          { "id": "t1", "text": "Submit Q2 market report", "time": "4:00 PM", "completed": false }
+        ],
+        "chat": {
+          "messages": [
+            { "id": "msg1", "text": "Found new trends in Boston area.", "time": "11:45 AM", "sender": "other", "avatar": "https://i.pravatar.cc/150?img=20" }
+          ]
+        }
+      }
+    ],
+    "favorites": [
+      {
+        "id": "c9",
+        "name": "Douglas Brown",
+        "role": "Manager",
+        "avatar": "https://i.pravatar.cc/150?img=15",
+        "phone": "(555) 901-2345",
+        "email": "douglas.b@brown.com",
+        "location": "Phoenix, USA",
+        "specialty": "Portfolio Management",
+        "analytics": {
+          "averageScore": { "value": 560, "change": "+25 pts", "period": "Last weeks", "rawValues": [500, 520, 540, 560] },
+          "topCharts": [
+            { "id": "t1", "value": 180, "color": "yellow" },
+            { "id": "t2", "value": 30, "pattern": "dots" },
+            { "id": "t3", "value": 110, "pattern": "stripes" },
+            { "id": "t4", "value": 140, "color": "gray" }
+          ],
+          "metrics": [
+            { "id": "m1", "label": "Properties", "value": 18, "color": "yellow", "indicator": "2^", "progress": 70 },
+            { "id": "m2", "label": "Lost Deals", "value": 4, "color": "red", "progress": 15 },
+            { "id": "m3", "label": "Won Deals", "value": 14, "color": "green", "indicator": "12^", "progress": 80 }
+          ]
+        },
+        "tasks": [
+          { "id": "t1", "text": "Review Phoenix regional status", "time": "5:00 PM", "completed": false }
+        ],
+        "chat": {
+          "messages": [
+            { "id": "msg1", "text": "Quarterly review looks solid.", "time": "3:00 PM", "sender": "other", "avatar": "https://i.pravatar.cc/150?img=15" }
+          ]
+        }
+      }
+    ]
+  },
+  "activeProfile": {
+    "id": "c1",
+    "name": "Gregory Clark",
+    "role": "Manager",
+    "avatar": "https://i.pravatar.cc/300?img=11",
+    "phone": "(555) 123-4567",
+    "email": "clark@gmail.com",
+    "location": "New York, USA",
+    "specialty": "Manager",
+    "analytics": {
+      "averageScore": { "value": 430, "change": "+38 pts", "period": "Last weeks", "rawValues": [380, 410, 430, 430] },
+      "topCharts": [
+        { "id": "t1", "value": 138, "color": "yellow" },
+        { "id": "t2", "value": 20, "pattern": "dots" },
+        { "id": "t3", "value": 123, "pattern": "stripes" },
+        { "id": "t4", "value": 123, "color": "gray" }
+      ],
+      "metrics": [
+        { "id": "m1", "label": "Deal Started", "value": 19, "color": "yellow", "indicator": "1^", "progress": 65 },
+        { "id": "m2", "label": "Lost Deals", "value": 25, "color": "red", "progress": 80 },
+        { "id": "m3", "label": "Won Deals", "value": 24, "color": "green", "indicator": "22^", "progress": 75 }
+      ]
+    },
+    "tasks": [
+      { "id": "t1", "text": "Enroll in real estate courses", "time": "6:11 PM", "completed": true },
+      { "id": "t2", "text": "Conduct price analysis", "time": "8:32 AM", "completed": true },
+      { "id": "t3", "text": "Enhance feedback system", "time": "8:12 PM", "completed": false }
+    ],
+    "chat": {
+      "messages": [
+        { "id": "msg1", "text": "Deal, I need to check something!", "time": "8:32 AM", "sender": "other", "avatar": "https://i.pravatar.cc/150?img=11" }
+      ]
+    }
+  },
+  "property": {
+    "address": "23345 Brightwood Cottage,\nNew York, OR 97477",
+    "image": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&q=80&w=600"
+  }
+}
